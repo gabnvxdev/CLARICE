@@ -1,0 +1,11 @@
+gsap.fromTo(".img-clarice",
+    {
+        y:-500,
+        opacity:0
+    },
+    {
+        y:0,
+        opacity:1,
+        duration:2
+    }
+)
